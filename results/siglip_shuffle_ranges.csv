@@ -1,0 +1,5 @@
+manual_category,gray_correct,min_correct,mean_correct,max_correct,seeds_above_gray,seeds
+action,12,12,14.25,17,17,20
+all,46,43,46.4,53,8,20
+object,13,11,14.8,18,15,20
+spatial,21,12,17.35,21,0,20

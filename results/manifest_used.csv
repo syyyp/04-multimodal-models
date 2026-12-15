@@ -1,0 +1,91 @@
+uid,filename,manual_category,subtype,positive_caption,negative_caption,shuffled_filename
+replace_rel:760,000000525155.jpg,spatial,support,A man walking with a goat on his shoulders,A man walking with a goat next to him.,000000521540.jpg
+replace_rel:748,000000030675.jpg,spatial,support,a black orange and yellow train on its track and some trees,A black orange and yellow train beside its track and some trees.,000000480985.jpg
+replace_rel:471,000000430056.jpg,spatial,support,A triple decker sandwich is sitting on a desk.,A triple decker sandwich is sitting beside a desk.,000000550322.jpg
+replace_rel:227,000000300842.jpg,spatial,support,The foot of a person on a skateboard is prominent in this photo.,The foot of a person next to a skateboard is prominent in this photo.,000000205776.jpg
+replace_rel:371,000000550322.jpg,spatial,support,Scissors and other utensils in a cup sitting on a desk. ,Scissors and other utensils in a cup next to a desk.,000000134886.jpg
+replace_rel:284,000000015079.jpg,spatial,support,Two sandwiches have been halved and placed on a plate with a knife.,Two sandwiches have been halved and placed beside a plate with a knife.,000000090108.jpg
+replace_rel:479,000000521540.jpg,spatial,support,A banana is on a plate with cookies and peanut butter.,A banana is next to a plate with cookies and peanut butter.,000000403817.jpg
+replace_rel:322,000000571893.jpg,spatial,support,A kitchen with a teapot on the stove and books on a shelf.,A kitchen with a teapot beside the stove and books on a shelf.,000000134882.jpg
+replace_rel:515,000000100582.jpg,spatial,support,Lettuce and tomatoes on a slice of pita bread.,Lettuce and tomatoes next to a slice of pita bread.,000000493286.jpg
+replace_rel:1291,000000134882.jpg,spatial,support,A cat sleeps on a bed with a plaid bedspread in front of a bookshelf.,A cat sleeps underneath a bed with a plaid bedspread in front of a bookshelf.,000000409475.jpg
+replace_rel:287,000000466125.jpg,spatial,vertical,A smiling child stands under a pink and red umbrella.,A smiling child stands above a pink and red umbrella.,000000461275.jpg
+replace_rel:307,000000104782.jpg,spatial,vertical,"A street sign reads ""Bacchanalia"" above a stop sign.","A street sign reads ""Bacchanalia"" below a stop sign.",000000300842.jpg
+replace_rel:579,000000561366.jpg,spatial,vertical,A cell phone on top of a calculator near a computer keyboard.,A cell phone underneath a calculator near a computer keyboard.,000000100582.jpg
+replace_rel:1128,000000090108.jpg,spatial,vertical,A white bathroom sink sitting under a bathroom window.,A white bathroom sink sitting above a bathroom window.,000000430056.jpg
+replace_rel:510,000000134886.jpg,spatial,vertical,A low flying airplane over a parked silver van. ,A low flying airplane below a parked silver van.,000000392722.jpg
+replace_rel:262,000000349860.jpg,spatial,vertical,a man in the air with a skateboard above a half pipe ,A man in the air with a skateboard below a half pipe.,000000487583.jpg
+replace_rel:828,000000461275.jpg,spatial,depth,A white street sign in front of  a green large tree.,A white street sign behind a green large tree.,000000015079.jpg
+replace_rel:971,000000268996.jpg,spatial,depth,A street sign in front of a skyscraper,A street sign behind a skyscraper.,000000571893.jpg
+replace_rel:390,000000151662.jpg,spatial,depth,a giraffe behind a fence eating grass from a feeder,A giraffe in front of a fence eating grass from a feeder.,000000525155.jpg
+replace_rel:170,000000388056.jpg,spatial,depth,A batter getting ready to bat with the catcher and umpire behind him.,A batter getting ready to bat with the catcher and umpire in front of him.,000000030675.jpg
+replace_rel:409,000000311303.jpg,spatial,depth,A cup with soda in front of a panini with a side of greens.,A cup with soda behind a panini with a side of greens.,000000388056.jpg
+replace_rel:678,000000409475.jpg,spatial,depth,A smiling pair of skiers with a huge snow covered mountain behind them.,A smiling pair of skiers with a huge snow covered mountain in front of them.,000000561366.jpg
+replace_rel:838,000000493286.jpg,spatial,depth,A vintage red car in front of a vintage army prop plane.,A vintage red car behind a vintage army prop plane.,000000466125.jpg
+replace_rel:1180,000000130699.jpg,spatial,depth,People playing a game on green grass in front of a building.,People playing a game on green grass behind a building.,000000349860.jpg
+replace_rel:1256,000000501523.jpg,spatial,containment,A black cat that is sitting in a sink.,A black cat that is sitting beside a sink.,000000151662.jpg
+replace_rel:242,000000205776.jpg,spatial,containment,a brown bear is lying asleep in a hammock,A brown bear is lying asleep next to a hammock.,000000130699.jpg
+replace_rel:233,000000392722.jpg,spatial,containment,A group of people standing outside of a double decker bus.,A group of people standing inside of a double decker bus.,000000104782.jpg
+replace_rel:1384,000000480985.jpg,spatial,containment,A motorcycle is parked inside of a building.,A motorcycle is parked outside of a building.,000000268996.jpg
+replace_rel:1070,000000487583.jpg,spatial,proximity,A table with a white cup and a cookie next to a toilet.,A table with a white cup and a cookie far from a toilet.,000000501523.jpg
+replace_rel:1320,000000403817.jpg,spatial,proximity,The grey and white cat stares up near a laptop.,"The grey and white cat is far from a laptop, staring up.",000000311303.jpg
+replace_rel:817,000000278353.jpg,action,pose,A small sheep is standing under a wooden fence post.,A small sheep is sleeping under a wooden fence post.,000000137246.jpg
+replace_rel:187,000000370677.jpg,action,pose,Some girls in colorful shirts standing by some pastries.,Some girls in colorful shirts walking past some pastries.,000000140640.jpg
+replace_rel:361,000000205834.jpg,action,pose,A brown dog laying on the ground with a metal bowl in front of him.,A brown dog sitting on the ground with a metal bowl in front of him.,000000494869.jpg
+replace_rel:154,000000153529.jpg,action,pose,A woman stands beside her luggage at an airport. ,A woman is sitting beside her luggage at an airport.,000000278353.jpg
+replace_rel:707,000000494869.jpg,action,pose,A woman standing at a kitchen counter with a child and a dog is behind her.,A woman sitting at a kitchen counter with a child and a dog is behind her.,000000148719.jpg
+replace_rel:111,000000535306.jpg,action,pose,A boy stands at the top of a jump with his skateboard.,A boy is sitting at the top of a jump with his skateboard.,000000490125.jpg
+replace_rel:521,000000021167.jpg,action,pose,A man and a women standing next to each other.,A man and a woman sitting next to each other.,000000231508.jpg
+replace_rel:202,000000314294.jpg,action,pose,An elephant standing in a shaded cleaning in a wooded area.,An elephant lying in a shaded clearing in a wooded area.,000000227187.jpg
+replace_rel:415,000000068409.jpg,action,pose,School boys sit cross legged in front of a chalkboard sign in a vintage black and white photo.,School boys stand cross legged in front of a chalkboard sign in a vintage black and white photo.,000000295316.jpg
+replace_rel:100,000000383386.jpg,action,pose,Three teddy bears that are sitting next to each other.,Three teddy bears that are lying down next to each other.,000000021167.jpg
+replace_rel:926,000000080671.jpg,action,human_action,someone that has some skiies on in the snow,Someone holding skiies is in the snow.,000000520301.jpg
+replace_rel:680,000000433980.jpg,action,human_action,A woman taking a selfie with a mobile phone.,A woman is giving her mobile phone to someone to take a picture.,000000215259.jpg
+replace_rel:494,000000147729.jpg,action,human_action,a man holding his cell phone up in a crowd,A man drops his cell phone in a crowd.,000000433980.jpg
+replace_rel:943,000000140640.jpg,action,human_action,A group of women wearing hats while standing at a dessert table.,A group of women holding hats while standing at a dessert table.,000000068409.jpg
+replace_rel:281,000000215259.jpg,action,human_action,Two people playing wii in a living room.,Two people watching wii in a living room.,000000379453.jpg
+replace_rel:713,000000137246.jpg,action,human_action,A woman holding a hot dog on the street.,A woman throwing a hot dog on the street.,000000113235.jpg
+replace_rel:618,000000311394.jpg,action,human_action,A small baby is holding a white and blue toothbrush.,A small baby is dropping a white and blue toothbrush.,000000314294.jpg
+replace_rel:211,000000113235.jpg,action,human_action,A hand is holding a carrot for a llama to chew. ,A hand is dropping a carrot for a llama to chew.,000000284296.jpg
+replace_rel:8,000000231508.jpg,action,human_action,A baseball player pitching a baseball on a field.,A baseball player fielding a baseball on a field.,000000153529.jpg
+replace_rel:898,000000520301.jpg,action,animal_action,A dog looking out the window of a car.,A dog jumping out of the window of a car.,000000166277.jpg
+replace_rel:455,000000166277.jpg,action,animal_action,A grey colored cat that is drinking from a glass of water.,A grey colored cat that is knocking over a glass of water.,000000383386.jpg
+replace_rel:122,000000490125.jpg,action,animal_action,White birds are gathered around a water puddle.,White birds are flying over a water puddle.,000000562121.jpg
+replace_rel:1316,000000122927.jpg,action,animal_action,Two birds walking down the road in the daytime.,Two birds flying over the road in the daytime.,000000535306.jpg
+replace_rel:1382,000000284296.jpg,action,animal_action,Giraffes leaning down to drink at a watering hole,Giraffes raising their heads from drinking at a watering hole.,000000147729.jpg
+replace_rel:268,000000152740.jpg,action,animal_action,A herd of animals grazing on a dry grass field.,A herd of animals running through a dry grass field.,000000122927.jpg
+replace_rel:1199,000000227187.jpg,action,animal_action,A small black and orange bird is perched on a table with banana peels in it.,A small black and orange bird is flying over a table with banana peels in it.,000000152740.jpg
+replace_rel:908,000000562121.jpg,action,animal_action,Two zebras fighting in a cloud of dust,Two zebras running through a cloud of dust.,000000080671.jpg
+replace_rel:769,000000148719.jpg,action,motion,An older Dodge pickup sits parked next to another older pickup.,An older Dodge pickup drives past another older pickup.,000000370677.jpg
+replace_rel:513,000000379453.jpg,action,motion,A large airplane flying in the blue sky.,A large airplane landing on the runway.,000000205834.jpg
+replace_rel:1047,000000295316.jpg,action,motion,Several people are riding the waves on their surfboards.,Several people are swimming in the waves.,000000311394.jpg
+replace_obj:743,000000076731.jpg,object,identity,A pen is sitting on top of a laptop.,A book is sitting on top of a laptop.,000000036844.jpg
+replace_obj:1493,000000184791.jpg,object,identity,a painting of fruit and a candle with a vase,A painting of flowers and a candle with a vase.,000000190923.jpg
+replace_obj:679,000000580757.jpg,object,identity,A fire hydrant that has the stars and stripes on it.,A mailbox that has the stars and stripes on it.,000000076731.jpg
+replace_obj:892,000000213224.jpg,object,identity,Two vases of fresh flowers sit on top of the table.,Two paintings of fresh flowers sit on top of the table.,000000579893.jpg
+replace_obj:1386,000000180135.jpg,object,identity,A young man holding a microphone and a skate board.,A young man holding a book and a skate board.,000000109798.jpg
+replace_obj:796,000000116208.jpg,object,identity,"A large pizza is shown on a table, with bottles and glasses of wine.","A large pasta dish is shown on a table, with bottles and glasses of wine.",000000236784.jpg
+replace_obj:703,000000117908.jpg,object,identity,A man looking in the refrigerator with a cat also looking inside ,A man looking in the refrigerator with a dog also looking inside.,000000095843.jpg
+replace_obj:1477,000000545129.jpg,object,identity,Three zebras huddling together in a very dry area,Three giraffes huddling together in a very dry area.,000000180135.jpg
+replace_obj:878,000000236784.jpg,object,identity,Two dogs are lying on the brown couch. ,Two cats are lying on the brown couch.,000000184791.jpg
+replace_obj:86,000000153568.jpg,object,identity,A close up of a stop sign with two hand written notes taped to it.,A close up of a mailbox with two hand written notes taped to it.,000000569565.jpg
+replace_obj:690,000000190923.jpg,object,identity,"An urban street with a streetlight, one way sign, and people walking.","An urban street with a streetlight, park bench, and people walking.",000000181859.jpg
+replace_obj:1445,000000579893.jpg,object,identity,a close up of a street sign with a sky background,A close up of a traffic light with a sky background.,000000116208.jpg
+replace_obj:300,000000022969.jpg,object,identity,Giraffes in their wood and grass zoo enclosure,Zebras in their wood and grass zoo enclosure.,000000289516.jpg
+replace_obj:263,000000456394.jpg,object,identity,A show floor with a shiny blue motorcycle surrounded by bars.,A show floor with a shiny blue scooter surrounded by bars.,000000153568.jpg
+replace_obj:1622,000000105264.jpg,object,identity,Young men playing on the beach with a cow in the foreground.,Young men playing on the beach with a seagull in the foreground.,000000049269.jpg
+replace_obj:1370,000000513283.jpg,object,identity,A small bunny character is on a plate of pizza.,A small dragon character is on a plate of pizza.,000000213224.jpg
+replace_obj:1362,000000289516.jpg,object,identity,An old time looking clock surrounded by greenery. ,An old time looking painting surrounded by greenery.,000000105264.jpg
+replace_obj:1089,000000095843.jpg,object,identity,A double decker bus is shown that is not in service.,A taxi is shown that is not in service.,000000338428.jpg
+replace_obj:1309,000000109798.jpg,object,identity,A variety of doughnuts sitting on a paper plate.,A variety of croissants sitting on a paper plate.,000000166287.jpg
+replace_obj:10,000000181859.jpg,object,identity,A grey and white cat lays in a sink.,A grey and white rabbit lays in a sink.,000000063740.jpg
+replace_obj:1319,000000036844.jpg,object,identity,A living room with wooden floors and white walls.,A bathroom with wooden floors and white walls.,000000189436.jpg
+replace_obj:1538,000000415238.jpg,object,identity,a painting of some colorful flowers on a table ,A painting of some colorful couches on a table.,000000523811.jpg
+replace_obj:536,000000338428.jpg,object,identity,An older pickup truck with decorative murals painted on.,An older bicycle with decorative murals painted on.,000000580757.jpg
+replace_obj:284,000000047828.jpg,object,identity,A bridge in the distance with multiple different colored lights.,A tunnel in the distance with multiple different colored lights.,000000456394.jpg
+replace_obj:999,000000063740.jpg,object,identity,A laptop computer and a desktop computer on a white desk,A tablet and a desktop computer on a white desk.,000000117908.jpg
+replace_obj:1193,000000523811.jpg,object,identity,A bird sits atop a wooden post and watches its surroundings,A squirrel sits atop a wooden post and watches its surroundings.,000000022969.jpg
+replace_obj:732,000000189436.jpg,object,identity,A teddy bear that appears to be made out of wood.,A vase that appears to be made out of wood.,000000545129.jpg
+replace_obj:584,000000569565.jpg,object,identity,A yellow dump truck driving past a forest.,A yellow bicycle riding past a forest.,000000415238.jpg
+replace_obj:423,000000166287.jpg,object,identity,A group of cows standing on top of a shore near water.,A group of sheep standing on top of a shore near water.,000000047828.jpg
+replace_obj:275,000000049269.jpg,object,identity,A horse and a dog positions for a picture outside.,A llama and a dog positions for a picture outside.,000000513283.jpg
